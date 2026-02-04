@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Debadatta Swain - AI/ML & Design Portfolio",
+  "description": "A high-end, professionally animated portfolio for Debadatta Swain, featuring AI/ML expertise, data analytics projects, and a custom Gemini-powered AI chat assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
